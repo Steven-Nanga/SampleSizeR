@@ -1,0 +1,13 @@
+# R session files
+.Rhistory
+.Rdata
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Shinyapps deployment config (contains account info)
+rsconnect/
+
+# OS files
+.DS_Store
+Thumbs.db
